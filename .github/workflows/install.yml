@@ -1,0 +1,32 @@
+name: Install
+# Installs and starts every package of the tap, the way a user does.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          PATH="/home/linuxbrew/.linuxbrew/bin:$PATH"
+          for formula in Formula/*.rb; do
+            tool=$(basename "$formula" .rb)
+            brew install "0furkancolak/tap/$tool"
+            brew test "0furkancolak/tap/$tool"
+          done
+          [ "$(uname)" = Darwin ] || exit 0
+          for cask in Casks/*.rb; do
+            [ -f "$cask" ] || continue
+            tool=$(basename "$cask" .rb)
+            brew install --cask "0furkancolak/tap/$tool"
+            "$tool" --version
+          done
