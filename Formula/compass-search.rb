@@ -1,18 +1,18 @@
 class CompassSearch < Formula
   desc "Fast search through files"
   homepage "https://compass-search.nafru.com/en/"
-  version "0.1.1"
-  license "MIT"
+  version "0.2.0"
+  license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/0furkancolak/compass-search/releases/download/v0.1.1/compass-search-0.1.1-universal-apple-darwin.zip"
-    sha256 "59607b36a4213ab29381f0849f4febe40b6345992b64b1193ad8204f45d22406"
+    url "https://github.com/0furkancolak/compass-search/releases/download/v0.2.0/compass-search-0.2.0-universal-apple-darwin.zip"
+    sha256 "21756ef085316925ac847c0235e0a33d8ec0e74eb3a635b2f3e75984db9d9329"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/0furkancolak/compass-search/releases/download/v0.1.1/compass-search-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "fa066dd9a3e4a24faef9a3703ccb7176fe0ec72a83003649c9e91db0c7f4e22e"
+    url "https://github.com/0furkancolak/compass-search/releases/download/v0.2.0/compass-search-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "c78553235cba5bb3a6b88ee4f29bea310e13435bd77faaf40d660295296d4581"
   end
 
   def install
