@@ -22,6 +22,8 @@ Free developer tools by [Nafru](https://nafru.com/en/tools). The Mac packages ru
 | [Atlas Disk](https://atlas-disk.nafru.com/en/) | What takes up space on your disk? | `brew install --cask 0furkancolak/tap/atlas-disk` |
 | [River Logs](https://river-logs.nafru.com/en/) | Many logs, one stream | `brew install --cask 0furkancolak/tap/river-logs` |
 | [Caravan Services](https://caravan-services.nafru.com/en/) | Starts the services of your project together | `brew install --cask 0furkancolak/tap/caravan-services` |
+| [Errand API](https://errand-api.nafru.com/en/) | HTTP requests that live in files | `brew install --cask 0furkancolak/tap/errand-api` |
+| [Ledger Git](https://ledger-git.nafru.com/en/) | A git client that never rewrites history | `brew install --cask 0furkancolak/tap/ledger-git` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `brew install --cask 0furkancolak/tap/tracelanes` |
 
 The command line tools also install on Linux (x86_64). The apps are for macOS, and their Linux packages are on the Releases page of each tool.
