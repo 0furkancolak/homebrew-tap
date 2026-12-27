@@ -20,6 +20,8 @@ Free developer tools by [Nafru](https://nafru.com/en/tools). The Mac packages ru
 | [Belfry Agents](https://belfry-agents.nafru.com/en/) | All your coding agents in one list | `brew install --cask 0furkancolak/tap/belfry-agents` |
 | [Pulse Metrics](https://pulse-metrics.nafru.com/en/) | Metrics for your machine | `brew install --cask 0furkancolak/tap/pulse-metrics` |
 | [Atlas Disk](https://atlas-disk.nafru.com/en/) | What takes up space on your disk? | `brew install --cask 0furkancolak/tap/atlas-disk` |
+| [River Logs](https://river-logs.nafru.com/en/) | Many logs, one stream | `brew install --cask 0furkancolak/tap/river-logs` |
+| [Caravan Services](https://caravan-services.nafru.com/en/) | Starts the services of your project together | `brew install --cask 0furkancolak/tap/caravan-services` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `brew install --cask 0furkancolak/tap/tracelanes` |
 
 The command line tools also install on Linux (x86_64). The apps are for macOS, and their Linux packages are on the Releases page of each tool.
