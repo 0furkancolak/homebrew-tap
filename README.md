@@ -17,6 +17,7 @@ Free developer tools by [Nafru](https://nafru.com/en/tools). The Mac packages ru
 | [Gale Speed](https://gale-speed.nafru.com/en/) | Network speed between two machines | `brew install 0furkancolak/tap/gale-speed` |
 | [Beacon Uptime](https://beacon-uptime.nafru.com/en/) | A monitor that tells you when a site is down | `brew install 0furkancolak/tap/beacon-uptime` |
 | [Ripple Watch](https://ripple-watch.nafru.com/en/) | Reruns a command when files change | `brew install 0furkancolak/tap/ripple-watch` |
+| [Cargo Speedup](https://cargo-speedup.nafru.com/en/) | A cargo extension for shorter Rust builds | `brew install 0furkancolak/tap/cargo-speedup` |
 | [Belfry Agents](https://belfry-agents.nafru.com/en/) | All your coding agents in one list | `brew install --cask 0furkancolak/tap/belfry-agents` |
 | [Pulse Metrics](https://pulse-metrics.nafru.com/en/) | Metrics for your machine | `brew install --cask 0furkancolak/tap/pulse-metrics` |
 | [Atlas Disk](https://atlas-disk.nafru.com/en/) | What takes up space on your disk? | `brew install --cask 0furkancolak/tap/atlas-disk` |
