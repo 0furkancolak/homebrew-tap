@@ -25,6 +25,7 @@ Free developer tools by [Nafru](https://nafru.com/en/tools). The Mac packages ru
 | [Errand API](https://errand-api.nafru.com/en/) | HTTP requests that live in files | `brew install --cask 0furkancolak/tap/errand-api` |
 | [Ledger Git](https://ledger-git.nafru.com/en/) | A git client that never rewrites history | `brew install --cask 0furkancolak/tap/ledger-git` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `brew install --cask 0furkancolak/tap/tracelanes` |
+| [Swale](https://swale.nafru.com/en/) | Every database, in one calm window | `brew install --cask 0furkancolak/tap/swale` |
 
 The command line tools also install on Linux (x86_64). The apps are for macOS, and their Linux packages are on the Releases page of each tool.
 
