@@ -1,6 +1,6 @@
 cask "atlas-disk" do
-  version "0.2.0"
-  sha256 "6b7df6e945bbea37a8d3691632e8be0ead6c9143b30f1614ca21935248df15e8"
+  version "0.3.0"
+  sha256 "8d5fc3ef8ca78821a430cedcfd916b67a20fd0cd4fd6b4b9072c56432090f456"
 
   url "https://github.com/0furkancolak/atlas-disk/releases/download/v#{version}/atlas-disk-#{version}-universal-apple-darwin.dmg"
   name "Atlas Disk"
