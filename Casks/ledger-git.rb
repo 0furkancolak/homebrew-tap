@@ -1,12 +1,13 @@
 cask "ledger-git" do
-  version "0.2.0"
-  sha256 "5b4771c29a9eb8283427568a5f287b050e0afa377fbb2607978cd80540cd74dd"
+  version "0.3.0"
+  sha256 "da48ea4478627c31af7b3fe2ae2a2a1f0efe59c27a52348af5c3e8503ef13245"
 
   url "https://github.com/0furkancolak/ledger-git/releases/download/v#{version}/ledger-git-#{version}-universal-apple-darwin.dmg"
   name "Ledger Git"
   desc "A git client that never rewrites history"
   homepage "https://ledger-git.nafru.com/en/"
 
+  auto_updates true
   depends_on macos: ">= :ventura"
 
   app "Ledger Git.app"

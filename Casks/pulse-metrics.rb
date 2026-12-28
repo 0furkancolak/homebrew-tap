@@ -1,12 +1,13 @@
 cask "pulse-metrics" do
-  version "0.2.0"
-  sha256 "19f7175e4f1dc5d5ebe00e33554b29c737feae4dc51e2c30f40ed2ccc2298a35"
+  version "0.3.0"
+  sha256 "7bbb36f0cbe2aed001fe6106800ca40b94c2fcc5bc6159f07ff24e01b26c450a"
 
   url "https://github.com/0furkancolak/pulse-metrics/releases/download/v#{version}/pulse-metrics-#{version}-universal-apple-darwin.dmg"
   name "Pulse Metrics"
   desc "Metrics for your machine"
   homepage "https://pulse-metrics.nafru.com/en/"
 
+  auto_updates true
   depends_on macos: ">= :ventura"
 
   app "Pulse Metrics.app"
