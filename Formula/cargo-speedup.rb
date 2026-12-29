@@ -1,18 +1,18 @@
 class CargoSpeedup < Formula
   desc "A cargo extension for shorter Rust builds"
   homepage "https://cargo-speedup.nafru.com/en/"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/0furkancolak/cargo-speedup/releases/download/v0.2.0/cargo-speedup-0.2.0-universal-apple-darwin.zip"
-    sha256 "c3f9df0fa1945f7d17c0fc048a9ff707c031947ec69d979093289145dc983d7f"
+    url "https://github.com/0furkancolak/cargo-speedup/releases/download/v0.3.0/cargo-speedup-0.3.0-universal-apple-darwin.zip"
+    sha256 "229d1e4a13a5d5d3b033c95af86a9d8c64e1152ca3b633f70074763d88fa4bff"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/0furkancolak/cargo-speedup/releases/download/v0.2.0/cargo-speedup-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "9ea851fe30412497007e22da7d6f9282d433dd8c6b7268c324ac98ee4a19ef0f"
+    url "https://github.com/0furkancolak/cargo-speedup/releases/download/v0.3.0/cargo-speedup-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "53ba66867052029629269fd9c399e535b4bec86a94f1f8ac1e71b734bbc8b3cd"
   end
 
   def install
