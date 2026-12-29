@@ -1,6 +1,6 @@
 cask "swale" do
-  version "0.3.0"
-  sha256 "0d9aafb4bc458b7d2349384b229e01b2d6114465ee0a2ee5f8bdd68bffb4291a"
+  version "0.4.0"
+  sha256 "c8f6fdfba352d903d25454acff798a62f7a173cdfca7f79e59850bb076514350"
 
   url "https://github.com/0furkancolak/swale/releases/download/v#{version}/swale-#{version}-universal-apple-darwin.dmg"
   name "Swale"
